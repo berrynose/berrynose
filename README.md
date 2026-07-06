@@ -16,7 +16,7 @@ i will never be friends with minors.<br>
 
 i don't play this game very often!!
 
-fandoms: homestuck, rain world, furry<Br>
+<b>fandoms</b>: homestuck, rain world, furry<Br>
 i also look at pokemon and warrior cats stuff but i haven't engaged with either of those in years. i like them for nostalgia purposes, but don't expect to have super in-depth conversations about them lol<br>
 ![homestucks](https://file.garden/Z57qHRjkm3sVToHX/stillahomestuck.gif)
 ![vriskafan](https://64.media.tumblr.com/89b6d4b6ee4cdd211a5e919b549a0446/a1d3370de3dfad9b-b8/s250x400/5a7d34eaec3f9ab56e3767131d054c7d63391c97.gifv)
